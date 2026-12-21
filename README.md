@@ -14,24 +14,25 @@
 
 <!-- SALT:BEGIN -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=7789"><img src="assets/ledger-light.svg?v=7789" width="100%" alt="Saltgrain ledger, height 7789"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ledger-dark.svg?v=7790"><img src="assets/ledger-light.svg?v=7790" width="100%" alt="Saltgrain ledger, height 7790"></picture>
 
 | 项目 | 数值 |
 |---|---|
-| **高度** | `7789` |
-| **链尖** | `7367ef187ebfc602d9a50cf55153d4ed5f6583f08b609ab76a331e4c9bc01a69` |
+| **高度** | `7790` |
+| **链尖** | `fcbe30acecccf255afb732ff5d27a99f8d76f38bd9d5163dd36e51137ad98333` |
 | **难度** | `1.0`  (bits `0x1e100000`) |
-| **累计工作量** | `13,167,251,119,487,426,843,568,816,863,240,066,240,727,289,815,584,456,098,192,548,618` 次预期尝试 |
-| **已发行** | `389500.00000000 SALT`，分布在 `7714` 个未花费输出上 |
+| **累计工作量** | `13,167,251,119,487,426,843,568,816,863,240,066,240,727,289,815,584,456,098,193,597,193` 次预期尝试 |
+| **已发行** | `389550.00000000 SALT`，分布在 `7715` 个未花费输出上 |
 | **下一块奖励** | `50.00000000 SALT` |
-| **距离下次难度调整** | `2` 块 |
-| **距离下次减半** | `202210` 块 |
-| **交易数** | `7802` |
+| **距离下次难度调整** | `1` 块 |
+| **距离下次减半** | `202209` 块 |
+| **交易数** | `7803` |
 
 ### 最近的盐块
 
 | # | 哈希 | 采盐者 | 留言 | 交易 | 奖励 | 时间 |
 |--:|---|---|---|--:|--:|---|
+| `7790` | `fcbe30acecccf255afb7…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `network rules are enforced by all participants` | `1` | `50.00000000` | 2026-12-21 17:20 UTC |
 | `7789` | `7367ef187ebfc602d9a5…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `meaning exists because we cannot be everything` | `1` | `50.00000000` | 2026-12-21 07:50 UTC |
 | `7788` | `f65e5d8d06b1bc443ae4…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `bitcoin&#x27;s verifiability creates a new paradigm in human coordination` | `1` | `50.00000000` | 2026-12-21 01:36 UTC |
 | `7787` | `53fc119c37cf53365945…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `the consensus rules are inviolable` | `1` | `50.00000000` | 2026-12-20 22:24 UTC |
@@ -41,7 +42,6 @@
 | `7783` | `0b48631d3dc4aed2922e…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `permissionless - they require no authority&#x27;s approval` | `1` | `50.00000000` | 2026-12-20 02:25 UTC |
 | `7782` | `936a285b2f1dbc727d58…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `timechain proves temporal ordering definitively` | `1` | `50.00000000` | 2026-12-19 23:35 UTC |
 | `7781` | `fedbb78df7d163bbfe33…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `attempts to change rules split the network` | `1` | `50.00000000` | 2026-12-19 20:40 UTC |
-| `7780` | `fee841e98f791141ca3f…` | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `societies evolve toward better coordination` | `1` | `50.00000000` | 2026-12-19 17:46 UTC |
 
 ### 采盐者
 
@@ -52,7 +52,7 @@
 | [@yannicksong0106](https://github.com/yannicksong0106) | `816` | `10.5%` |
 | [@sxxso](https://github.com/sxxso) | `697` | `8.9%` |
 | [@StevenQinDev](https://github.com/StevenQinDev) | `330` | `4.2%` |
-| [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `253` | `3.2%` |
+| [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `254` | `3.3%` |
 | [@ptcy03](https://github.com/ptcy03) | `185` | `2.4%` |
 | [@dsyoierDSY](https://github.com/dsyoierDSY) | `4` | `0.1%` |
 
@@ -67,7 +67,7 @@ _运行 `python3 saltbox.py identity --handle 你的GitHub用户名` 并把它�
 | [@yannicksong0106](https://github.com/yannicksong0106) | `salt1q0rvj5waf6esv8rktd9m7kw2qfncv2d0h4u8002` | `38099.87000000 SALT` |
 | [@sxxso](https://github.com/sxxso) | `salt1qf9e3eu3qeekvm7kgwyc7d8ylfk8llq7juwx5sq` | `33250.00000000 SALT` |
 | [@StevenQinDev](https://github.com/StevenQinDev) | `salt1q5umsmm2dcf3dhgvpw6n6xd2zu7xtnfswmgypew` | `16500.00000000 SALT` |
-| _未认领_ | `salt1qzcegwtpphkd3cee8jq5hvwnc36cjtmxlvhejd8` | `10900.00000000 SALT` |
+| _未认领_ | `salt1qzcegwtpphkd3cee8jq5hvwnc36cjtmxlvhejd8` | `10950.00000000 SALT` |
 | [@ptcy03](https://github.com/ptcy03) | `salt1q728yr9vqc7vcjd9kpfelgsphuz56fyxkvp2jf5` | `9250.00000000 SALT` |
 | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `salt1q5lzywhrm8rlrrrpgez7ptsvctwf7svytkdzzex` | `6100.05600000 SALT` |
 | _未认领_ | `salt1qf0nwg9yj39f4qhjmtts64lpvpd25z7qzazs83z` | `200.00000000 SALT` |
@@ -85,7 +85,7 @@ _运行 `python3 saltbox.py identity --handle 你的GitHub用户名` 并把它�
 | `2785` | [@yannicksong0106](https://github.com/yannicksong0106) | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `399.99000000` | exch acct x1 + bal x100 (batch2) |
 | `2785` | [@yannicksong0106](https://github.com/yannicksong0106) | [@Cheerimy-Studio](https://github.com/Cheerimy-Studio) | `300.12000000` | exch acct x1 + bal x100 (batch2) |
 
-<sub>以上内容由 `chain/blocks.jsonl` 在高度 7789 自动生成，任何人可用 <code>python3 verify.py</code> 自行核验。</sub>
+<sub>以上内容由 `chain/blocks.jsonl` 在高度 7790 自动生成，任何人可用 <code>python3 verify.py</code> 自行核验。</sub>
 
 <!-- SALT:END -->
 
